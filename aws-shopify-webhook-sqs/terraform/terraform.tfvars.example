@@ -1,0 +1,6 @@
+aws_region          = "eu-central-1"
+# profile           = "your-aws-cli-profile"
+environment         = "dev"
+project_name        = "shopify-webhook"
+allowed_shop_domain = "practice-store.myshopify.com"
+shopify_app_secret  = "replace-with-your-shopify-app-client-secret"
