@@ -1,0 +1,38 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries/
+.idea/**/shelf/
+.idea/**/httpRequests/
+.idea/**/queries/
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
+out/
+
+# Java/Kotlin build outputs
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+
+# Maven
+.mvn/timing.properties
+
+# Logs and runtime files
+*.log
+*.pid
+
+# Local environment
+.env
+.env.*
+!.env.example
