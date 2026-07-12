@@ -29,3 +29,19 @@ target/
 .env
 .env.*
 !.env.example
+
+# Terraform
+terraform.tfvars
+*.auto.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Lambda packaging
+lambda.zip
