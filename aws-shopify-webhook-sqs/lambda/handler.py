@@ -1,16 +1,19 @@
 import base64
 import hashlib
 import hmac
+import json
 import os
 
 import boto3
 
 
 def response(status_code, message):
+    body = {"status": message} if 200 <= status_code < 300 else {"error": message}
+
     return {
         "statusCode": status_code,
         "headers": {"content-type": "application/json"},
-        "message": message,
+        "body": json.dumps(body),
     }
 
 
